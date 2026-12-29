@@ -12,9 +12,9 @@
 
 ## 01 / About me
 
-I'm Aazam, a full-stack developer focused on building practical applications with thoughtful interfaces, reliable backends, and useful AI integrations. I enjoy taking a project from the first prototype through implementation, testing, and documentation.
+I'm Aazam, a full-stack developer focused on building practical applications with thoughtful interfaces, reliable backends, and useful AI integrations. I enjoy taking a project from the first prototype through implementation, testing, and documentation. I also build useful automations with n8n, experiment with prompt engineering, and explore emerging AI tools to discover practical ways of improving everyday workflows.
 
-**What I build:** web applications · REST APIs · AI-assisted tools · workflow automation
+**What I build:** web applications · REST APIs · AI-assisted tools · n8n workflows · prompt-driven automations
 
 ## 02 / Featured work
 
@@ -95,6 +95,8 @@ I'm Aazam, a full-stack developer focused on building practical applications wit
 **AI, Automation & Workflow**
 
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7950F2?style=flat-square)
 ![Automation](https://img.shields.io/badge/Workflow_Automation-D4B996?style=flat-square&logoColor=11151D)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -105,6 +107,7 @@ I'm Aazam, a full-stack developer focused on building practical applications wit
 
 - Create polished, usable applications from real-world ideas.
 - Build reliable APIs and meaningful AI integrations.
+- Explore emerging AI models, agentic assistants such as ChatGPT Dots, and new technologies with a hands-on, curious mindset.
 - Learn by shipping, testing and iterating on the work.
 
 ---
