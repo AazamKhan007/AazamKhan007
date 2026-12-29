@@ -1,25 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
   <title id="title">Aazam Shahid Khan — developer portfolio</title>
-  <desc id="desc">An editorial dark header with champagne typography, a geometric AK monogram and a subtle blueprint grid.</desc>
+  <desc id="desc">An editorial dark header with champagne typography, a geometric AK monogram, and a slow ambient light sweep. Reduced-motion preferences are respected.</desc>
+  <style>
+    .status-light { animation: breathe 3.6s ease-in-out infinite; }
+    .cursor { animation: cursor-glow 2.4s ease-in-out infinite; }
+    .monogram { stroke-dasharray: 100; stroke-dashoffset: 0; animation: draw-mark 2s cubic-bezier(.2,.7,.3,1) both; }
+    .sweep { opacity: 0; animation: light-sweep 8s ease-in-out infinite; }
+    .accent-dot { animation: accent-travel 5.2s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: .6; } 50% { opacity: 1; } }
+    @keyframes cursor-glow { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
+    @keyframes draw-mark { from { stroke-dashoffset: 100; opacity: .4; } to { stroke-dashoffset: 0; opacity: 1; } }
+    @keyframes light-sweep { 0%,10% { transform: translateX(0); opacity: 0; } 23% { opacity: .42; } 55% { transform: translateX(395px); opacity: 0; } 100% { transform: translateX(395px); opacity: 0; } }
+    @keyframes accent-travel { 0%,100% { transform: translateX(0); opacity: .4; } 50% { transform: translateX(47px); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .status-light, .cursor, .monogram, .sweep, .accent-dot { animation: none; }
+      .monogram { stroke-dashoffset: 0; opacity: 1; }
+      .sweep { opacity: 0; }
+    }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171C25"/><stop offset="0.58" stop-color="#10131A"/><stop offset="1" stop-color="#0B0D12"/></linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0DBB5"/><stop offset="1" stop-color="#A88756"/></linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D4B996" stop-opacity="0"/><stop offset=".5" stop-color="#D4B996" stop-opacity=".23"/><stop offset="1" stop-color="#D4B996" stop-opacity="0"/></linearGradient>
+    <clipPath id="mark-panel"><rect x="890" y="69" width="302" height="202" rx="13"/></clipPath>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#D4B996" stroke-opacity=".065"/></pattern>
   </defs>
   <rect x="1" y="1" width="1278" height="338" rx="22" fill="url(#bg)" stroke="#343944" stroke-width="2"/>
   <rect x="2" y="2" width="1276" height="336" rx="21" fill="url(#grid)"/>
   <path d="M48 44H1232M48 296H1232" stroke="#6D6251" stroke-opacity=".7"/>
   <path d="M850 44V296" stroke="#6D6251" stroke-opacity=".65"/>
-  <circle cx="64" cy="26" r="3" fill="#D4B996"/><circle cx="78" cy="26" r="3" fill="#59616B"/><circle cx="92" cy="26" r="3" fill="#59616B"/>
+  <circle class="status-light" cx="64" cy="26" r="3" fill="#D4B996"/><circle cx="78" cy="26" r="3" fill="#59616B"/><circle cx="92" cy="26" r="3" fill="#59616B"/>
   <text x="1230" y="31" text-anchor="end" font-family="monospace" font-size="13" letter-spacing="1.4" fill="#A7A9AF">DESIGN · ENGINEERING · AI</text>
   <text x="76" y="86" font-family="monospace" font-size="17" letter-spacing="3" fill="#D4B996">HELLO, WORLD. I'M</text>
+  <rect class="cursor" x="318" y="72" width="3" height="18" rx="1" fill="#D4B996"/>
   <text x="76" y="156" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5" fill="#FAF7F2">Aazam Shahid Khan</text>
   <rect x="76" y="178" width="56" height="3" rx="1.5" fill="url(#accent)"/>
+  <circle class="accent-dot" cx="80" cy="179.5" r="2.3" fill="#FFF0D2"/>
   <text x="76" y="215" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" fill="#E4D2B2">FULL-STACK DEVELOPER</text>
   <text x="76" y="252" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#C1C6CF">AI &amp; workflow automation · Web applications · APIs</text>
   <rect x="890" y="69" width="302" height="202" rx="13" fill="#11151D" stroke="#4B4C4D"/>
+  <g clip-path="url(#mark-panel)"><rect class="sweep" x="800" y="69" width="90" height="202" fill="url(#light)"/></g>
   <path d="M914 93h16m-8-8v16M1168 93h-16m8-8v16M914 246h16m-8-8v16M1168 246h-16m8-8v16" stroke="#D4B996" stroke-opacity=".67" stroke-width="1.5" fill="none"/>
-  <path d="M939 215L985 121L1031 215M961 171h48M1058 122v93M1058 172l73-50M1058 172l76 43" stroke="url(#accent)" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+  <path class="monogram" pathLength="100" d="M939 215L985 121L1031 215M961 171h48M1058 122v93M1058 172l73-50M1058 172l76 43" stroke="url(#accent)" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
   <text x="1041" y="251" font-family="monospace" font-size="12" letter-spacing="2" text-anchor="middle" fill="#A7A9AF">A K / DEV</text>
   <text x="76" y="318" font-family="monospace" font-size="12" letter-spacing="1.4" fill="#9BA1AC">BUILD WITH INTENT</text>
   <text x="1230" y="318" font-family="monospace" font-size="12" letter-spacing="1.4" text-anchor="end" fill="#9BA1AC">GITHUB / AAZAMKHAN007</text>
