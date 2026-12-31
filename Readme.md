@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://atelier-aazam.vercel.app/">
+<a href="https://aazamkhan.me/">
   <img src="./assets/profile-banner.svg" width="100%" alt="Aazam Shahid Khan — Full-Stack Developer, AI and Workflow Automation" />
 </a>
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-D4B996?style=for-the-badge&logo=vercel&logoColor=11151D)](https://atelier-aazam.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aazamkhan0007) [![GitHub](https://img.shields.io/badge/AAZAMKHAN007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AazamKhan007)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-D4B996?style=for-the-badge&logo=vercel&logoColor=11151D)](https://aazamkhan.me/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aazamkhan0007) [![GitHub](https://img.shields.io/badge/AAZAMKHAN007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AazamKhan007)
 
 </div>
 
@@ -115,5 +115,5 @@ I'm Aazam, a full-stack developer focused on building practical applications wit
 <div align="center">
   <b>Build with intent. Keep improving.</b>
   <br />
-  <a href="https://atelier-aazam.vercel.app/">Explore my portfolio ↗</a>
+  <a href="https://aazamkhan.me/">Explore my portfolio ↗</a>
 </div>
